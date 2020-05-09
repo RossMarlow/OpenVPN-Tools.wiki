@@ -4,6 +4,6 @@ The MAC whitelist functions as a post authentication (username, password, 2FA ar
 
 The script provided by OpenVPN using the link above only supports 2 MAC addresses. I've included a modified version of the script in this repository which supports 10 MAC/UUIDs using the below pattern:
  - pvt_hw_addr
- - pvt_hw_addr2\
- ...
+ - pvt_hw_addr2
+ - ...
  - pvt_hw_addr10
