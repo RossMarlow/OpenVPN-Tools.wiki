@@ -11,10 +11,10 @@ The script provided by OpenVPN using the link above only supports 2 MAC addresse
  - ...
  - pvt_hw_addr10
 
-We also add a second property with "_desc" appended as a description of the whitelisted MAC/UUID. For example:\
-NB. Use "pvt_hw_addr1_desc" for "pvt_hw_addr"
+We also add a second property with "_desc" appended as a description of the whitelisted MAC/UUID. For example:
  - "pvt_hw_addr5" = "aa:bb:cc:dd:ee:ff"
  - "pvt_hw_addr5_desc" = "Ross's ZBook LAN"
+NB. Use "pvt_hw_addr1_desc" for "pvt_hw_addr"
 
 ***
 ### How to enable
