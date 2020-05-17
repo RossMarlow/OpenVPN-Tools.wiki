@@ -1,5 +1,5 @@
 OpenVPN Tools\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[MAC Whitelist](https://github.com/RossMarlow/OpenVPN-Tools/wiki/MAC-Whitelist)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[MAC Whitelist](https://github.com/RossMarlow/OpenVPN-Tools/wiki/MAC-Whitelist)\
 Usage\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Authentication\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MAC Whitelist\
