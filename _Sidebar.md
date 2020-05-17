@@ -8,4 +8,4 @@ Screenshots\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;OpenVPN Tools\
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Preferences\
 Logging\
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Log Files
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Log Files](https://github.com/RossMarlow/OpenVPN-Tools/wiki/Logging---Log-Files)
